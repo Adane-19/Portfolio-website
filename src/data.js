@@ -11,6 +11,8 @@ import {
 } from 'react-icons/fa';
 import { SiFlutter, SiDart, SiMysql } from 'react-icons/si';
 
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 export const navLinks = [
   { name: 'Home', href: '#home' },
   { name: 'About', href: '#about' },
@@ -27,7 +29,7 @@ export const personalInfo = {
   location: 'Addis Ababa, Ethiopia',
   email: 'adanedessie19@gmail.com',
   phone: '+251 929 572 528',
-  cvUrl: '/Adane_Dessie_CV.pdf',
+  cvUrl: publicAsset('Adane_Dessie_CV.pdf'),
   greeting: "Hi, I'm",
   titles: ['Full-Stack Developer', 'Problem Solver', 'Networking & Security Expert'],
   summary:
@@ -157,19 +159,19 @@ export const certificates = [
     id: 1,
     name: 'Introduction to Cyber Security',
     issuer: 'Cisco Networking Academy',
-    file: '/cirtificate/Introduction_to_Cybersecurity_certificate_adanedessie18-gmail-com_9e79344f-b47b-465d-af96-6b1b5ae813fb.pdf',
+    file: publicAsset('cirtificate/Introduction_to_Cybersecurity_certificate_adanedessie18-gmail-com_9e79344f-b47b-465d-af96-6b1b5ae813fb.pdf'),
   },
   {
     id: 2,
     name: 'Networking Basics',
     issuer: 'Cisco Networking Academy',
-    file: '/cirtificate/Networking_Basics_certificate_adanedessie18-gmail-com_479249cc-0939-4348-b27d-be7b7bc91094.pdf',
+    file: publicAsset('cirtificate/Networking_Basics_certificate_adanedessie18-gmail-com_479249cc-0939-4348-b27d-be7b7bc91094.pdf'),
   },
   {
     id: 3,
     name: 'AI Fundamentals',
     issuer: 'Udacity (Global Chapters – Ethiopia, Ethio Coders)',
-    file: '/cirtificate/adane_udacity_5th_coder.pdf',
+    file: publicAsset('cirtificate/adane_udacity_5th_coder.pdf'),
   },
 ];
 
@@ -198,15 +200,14 @@ export const socialLinks = [
   { id: 2, name: 'LinkedIn', url: 'https://www.linkedin.com/in/adane-dessie-b22801372', icon: FaLinkedin },
 ];
 
-export const profileImage =
-  '/photo.jpg';
+export const profileImage = publicAsset('photo.jpg');
 
 export const projects = [
   {
     id: 1,
     title: 'Student Chatbot App',
     description: 'AI-powered mobile chatbot for student guidance and academic support.',
-    image: '/chatbot-app.svg',
+    image: publicAsset('chatbot-app.svg'),
     techStack: ['Flutter', 'Dart', 'Firebase', 'AI'],
     githubUrl: 'https://github.com/Adane-19/Sacha--final-year',
     liveUrl: '#',
